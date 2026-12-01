@@ -17,7 +17,8 @@ const square = function (number) {
 
 const map = function (array, mapper) {
   return reduce(array, function (accumulator, number) {
-    return [...accumulator, mapper(number)];
+    accumulator.push(mapper(number));
+    return accumulator;
   }, [])
 };
 
